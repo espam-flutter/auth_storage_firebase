@@ -1,0 +1,27 @@
+name: auth_storage_firebase
+description: "App móvil con Firebase Auth y Storage (MVVM + Provider)."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  firebase_auth: ^5.5.4 # [Firebase Auth] SDK de autenticación
+  firebase_core: ^3.13.1 # [Firebase Core] Inicialización y configuración base
+  firebase_storage: ^12.4.6 # [Firebase Storage] SDK de almacenamiento de archivos
+  image_picker: ^1.1.2
+  provider: ^6.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
